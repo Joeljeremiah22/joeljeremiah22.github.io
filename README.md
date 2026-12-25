@@ -2,7 +2,7 @@
 
 Personal academic website of Jerry Joel (MSc Applied Statistics, KFUPM), hosted on GitHub Pages.
 
-Live site: https://joeljeremiah22.github.io/-/
+Live site: https://joeljeremiah22.github.io/
 
 ## Contents
 
